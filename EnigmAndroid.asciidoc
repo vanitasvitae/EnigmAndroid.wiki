@@ -1,0 +1,4 @@
+Welcome to EnigmAndroid!
+This is an Android App simulating the Enigma Machine, used to encipher messages in World War II.
+
+Please feel free to contribute (Report issues etc)!
