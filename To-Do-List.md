@@ -35,3 +35,6 @@ This might be a harder task, since the historical Enigma had only 26 contacts pe
 
 ### Implement and succeed test cases to ensure correct functionality
 Since there are frequent changes to the code, some automated tests that check for correct functionality and accurate encryption would be nice. 
+
+### Transform spaghetti code into a more-attractive-type-of-pasta-code
+Yeah... I'm working on that every single time after I added a bigger feature. Additional functions tend to muddle up the source code :/
