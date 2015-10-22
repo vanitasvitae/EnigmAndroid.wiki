@@ -13,7 +13,7 @@ Included models (incl. ETWs, UKWs and rotors):
 * R
 * T
 
-Missing models:
+Missing models (Information about wiring etc. welcome!):
 * KD 
 * Z - Enigma that is designed to en-/decrypt numbers. - Not enough information available
 * A - Not enough information available
