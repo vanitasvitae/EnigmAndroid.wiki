@@ -14,7 +14,7 @@ Included models (incl. ETWs, UKWs and rotors):
 * T
 
 Missing models (Information about wiring etc. welcome!):
-* KD 
+* KD - Implemented, will be included in next release
 * Z - Enigma that is designed to en-/decrypt numbers. - Not enough information available
 * A - Not enough information available
 * B - Not enough information available
